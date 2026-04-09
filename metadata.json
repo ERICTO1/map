@@ -1,0 +1,5 @@
+{
+  "name": "Solar Map Interface",
+  "description": "Interactive map showing nearby solar installation cases with savings estimates.",
+  "requestFramePermissions": ["geolocation"]
+}
